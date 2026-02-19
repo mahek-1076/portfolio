@@ -82,12 +82,6 @@ const origin = Astro.url.origin;
               (link) => link.displayOn !== "dock"
             )}
           />
-          {/* Dock for mobile - show 'both' and 'dock' items */}
-          <Dock
-            extraLinks={general.extraLinks.filter(
-              (link) => link.displayOn !== "fab"
-            )}
-          />
         </>
       )
     }
