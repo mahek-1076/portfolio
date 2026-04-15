@@ -1,7 +1,7 @@
 name: Mahek
 title: title
 description: second year uni student trying to build a design portfolio with a frequent interest in web dev, snakes, spiders, scorpions and anything people find scary.
-avatar: '@assets/hero/avatar.png'
+avatar: ""
 socialLinks:
   - url: "https://mail.google.com/mail/?view=cm&fs=1&to=mahekpamnani10@gmail.com"
     icon: Email
